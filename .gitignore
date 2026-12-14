@@ -1,0 +1,9 @@
+.cache/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+results*.txt
+headings_q*.txt
+*.zip
